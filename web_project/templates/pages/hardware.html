@@ -1,0 +1,36 @@
+{% extends "layouts/base.html" %}
+
+{% block title %}Hardware{% endblock %}
+
+{% block content %}
+<h1>Contoh Hardware</h1>
+<p>Hardware adalah perangkat keras komputer yang dapat dilihat dan disentuh secara fisik.</p>
+
+<div class="hardware-list">
+
+    <div class="hardware-item">
+        <h3>Mouse</h3>
+        <img src="{{ url_for('static', filename='img/mouse.png') }}" width="150">
+        <p>Digunakan untuk menggerakkan pointer di layar.</p>
+    </div>
+
+    <div class="hardware-item">
+        <h3>Keyboard</h3>
+        <img src="{{ url_for('static', filename='img/keyboard.png') }}" width="150">
+        <p>Digunakan untuk memasukkan teks dan perintah.</p>
+    </div>
+
+    <div class="hardware-item">
+        <h3>CPU</h3>
+        <img src="{{ url_for('static', filename='img/cpu.png') }}" width="150">
+        <p>Otak komputer yang memproses semua instruksi.</p>
+    </div>
+
+    <div class="hardware-item">
+        <h3>Monitor</h3>
+        <img src="{{ url_for('static', filename='img/monitor.png') }}" width="150">
+        <p>Menampilkan output visual dari komputer.</p>
+    </div>
+
+</div>
+{% endblock %}
